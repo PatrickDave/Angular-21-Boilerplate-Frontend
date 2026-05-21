@@ -1,4 +1,4 @@
 export const environment = {
     production: true,
-    apiUrl: 'https://angular-boiler-plate-21-backend.onrender.com'
+    apiUrl: 'https://angular-21-boilerplate-backend-28bw.onrender.com'
 };
